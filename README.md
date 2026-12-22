@@ -1,15 +1,20 @@
-# TP CN3 - Suivi de projet GitHub
+# Convertisseur de température (TP Git / GitHub)
 
 ## Contexte
-Projet réalisé dans le cadre du TP CN3 pour gérer et suivre l'évolution d'un projet informatique avec Git et GitHub[cite: 1].
+Projet réalisé en Python dans le cadre d'un TP pour apprendre à suivre l'évolution d'un code source avec Git et GitHub.
 
 ## Objectifs
-- Créer et cloner un dépôt GitHub[cite: 1, 2]
-- Réaliser au moins 5 commits significatifs[cite: 4]
-- Rédiger un fichier README clair et vérifier l'historique des commits[cite: 4]
+- Structurer un petit projet Python modulaire (`fonctions.py` et `main.py`)
+- Réaliser plusieurs commits clairs et réguliers
+- Documenter le projet et vérifier l'historique sur GitHub
 
 ## Fonctionnalités réalisées
-- Initialisation du dépôt et création du README initial
+- Conversion Celsius vers Fahrenheit (`celsius_vers_fahrenheit`)
+- Conversion Fahrenheit vers Celsius (`fahrenheit_vers_celsius`)
+- Conversion Celsius vers Kelvin (`celsius_vers_kelvin`)
+- Menu interactif en ligne de commande dans `main.py` avec gestion des erreurs de saisie
 
 ## Technologies utilisées
-- Git, GitHub et Markdown
+- Python 3
+- Git et GitHub
+- Markdown
